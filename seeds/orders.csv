@@ -1,0 +1,7 @@
+order_id,customer_id,order_date,order_status
+1,1,2024-01-15,delivered
+2,2,2024-01-16,processing
+3,1,2024-01-20,delivered
+4,3,2024-01-22,cancelled
+5,2,2024-02-01,delivered
+6,3,2024-02-05,processing

@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: Cleaned and standardized customer data from the raw source
+    columns:
+      - name: customer_id
+        description: Unique customer identifier
+        data_type: integer
+        tests:
+          - not_null
+          - unique
+      - name: customer_unique_id
+        description: Customer UUID from source system
+        data_type: varchar
+      - name: customer_zip_code_prefix
+        description: 5-digit ZIP code prefix for customer location
+        data_type: varchar
+      - name: customer_city
+        description: City of customer residence (original)
+        data_type: varchar
+      - name: customer_state
+        description: State abbreviation (original)
+        data_type: varchar
+      - name: customer_city_clean
+        description: City name standardized to uppercase
+        data_type: varchar
+      - name: customer_state_clean
+        description: State code standardized to uppercase
+        data_type: varchar
+      - name: loaded_at
+        description: Timestamp when record was loaded into warehouse
+        data_type: timestamp
